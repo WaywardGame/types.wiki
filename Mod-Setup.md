@@ -35,7 +35,7 @@ Updates your mod to the currently-installed Wayward version. This is only useful
 # Example Usage
 1. Open a Command Prompt, Terminal, or Shell.
     - On Windows you can use Command Prompt or Powershell.
-    - On macOS you can use Terminal.
+    - On macOS or Linux you can use Terminal or Console.
 
 2. Navigate to your Wayward installation's `mods` folder.
     - Windows Example: `cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"`
