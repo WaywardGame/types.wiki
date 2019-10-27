@@ -1,6 +1,6 @@
 **Getting Started**
 - [Prerequisites](./Prerequisites)
-- [+mod create & update](./-mod-create-&-update)
+- [`+mod create` & `+mod update`](./-mod-create-&-update)
 - [mod.json](./mod.json)
 - [Extracting Assets](./Extracting-Wayward-Assets)
 - [Resources & Examples](./Resources-&-Examples)
