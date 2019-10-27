@@ -15,9 +15,9 @@ Each mod requires at least one kind of content.
 
 ## Script Properties
 
-#### `file`
+#### `file` (required for scripts)
 
-#### `waywardVersion`
+#### `waywardVersion` (required for scripts)
 
 #### `multiplayer`
 
