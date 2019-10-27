@@ -1,7 +1,7 @@
 Wayward is written in [TypeScript](https://www.typescriptlang.org/index.html), a strongly-typed superset of JavaScript. This means that mods will use TypeScript as well, working against the base-game code.
 
 # Setting Up a Script Mod
-<sup>This section will use Windows. For general examples with macOS and Linux, see the [Mod Setup Examples](./Mod-Setup#example-usage).</sup>
+<sup>This section will use Windows. For general examples with macOS and Linux, see the [Mod Setup Examples](./-mod-create-&-update#example-usage).</sup>
 ```bat
 cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
 "../wayward.cmd" +mod create HelloWorld +script
@@ -30,7 +30,7 @@ tsconfig.json
 ```
 
 #### `node_modules`
-Contains data that tells TypeScript about the stuff that's in the base game, stuff that you can import and mess with. Never edit the files in this folder. To update them to the latest version, run [`+mod update`](./Mod-Setup#mod-update).
+Contains data that tells TypeScript about the stuff that's in the base game, stuff that you can import and mess with. Never edit the files in this folder. To update them to the latest version, run [`+mod update`](./-mod-create-&-update#mod-update).
 
 #### `src/Mod.ts`
 This is the TypeScript class file for your mod. To the game, it is the equivalent of your mod. With it, you can hook into base-game functionality and register new parts of the game.
