@@ -43,6 +43,6 @@ Updates your mod to the currently-installed Wayward version. This is only useful
     - Linux Example: `cd "/home/USER/.local/share/Steam/steamapps/common/Wayward/mods"`
 
 3. Run a command to create or update a mod in that folder.
-    - Windows Example: `../wayward.cmd +mod create MyCoolMod +script`
-    - macOS Example: `../Wayward.app/Contents/MacOS/Electron +mod create MyCoolMod +script`
-    - Linux Example: `../wayward +mod create MyCoolMod +script`
+    - Windows Example: `"../wayward.cmd" +mod create MyCoolMod +script`
+    - macOS Example: `"../Wayward.app/Contents/MacOS/Electron" +mod create MyCoolMod +script`
+    - Linux Example: `"../wayward" +mod create MyCoolMod +script`
