@@ -1,6 +1,9 @@
 Setting up a Wayward mod is relatively straightforward. This was the case before, but moreso as of 2.8 when the mod generation and updating commands were added. Now, the game will generate all the necessary files for you.
 
-**Note**: This guide will use `wayward.cmd` for Wayward commands. However, on other operating systems, `wayward.cmd` doesn't exist and you will need to use the bare `wayward` instead.
+**Note**: This guide will use `wayward.cmd` for Wayward commands. However, the command you actually need to use varies by operating system.
+- Windows: `wayward.cmd`
+- Linux: `wayward`
+- macOS: `Wayward.app/Contents/MacOS/Electron`
 
 ## Prerequisites
 [Node.js](https://nodejs.org) _must_ be installed on your computer.
@@ -28,3 +31,18 @@ The `mod.json` file will be updated automatically with the new additions.
 ## +mod update
 `wayward.cmd +mod update <path>`  
 Updates your mod to the currently-installed Wayward version. This is only useful if you have scripts.
+
+# Example Usage
+1. Open a Command Prompt, Terminal, or Shell.
+    - On Windows you can use Command Prompt or Powershell.
+    - On macOS you can use Terminal.
+
+2. Navigate to your Wayward installation's `mods` folder.
+    - Windows Example: `cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"`
+    - macOS Example: `cd "/Users/USER/Library/Application Support/Steam/SteamApps/common/Wayward/mods"`
+    - Linux Example: `cd "/home/USER/.local/share/Steam/steamapps/common/Wayward/mods"`
+
+3. Run a command to create or update a mod in that folder.
+    - Windows Example: `../wayward.cmd +mod create MyCoolMod +script`
+    - macOS Example: `../Wayward.app/Contents/MacOS/Electron +mod create MyCoolMod +script`
+    - Linux Example: `../wayward +mod create MyCoolMod +script`
