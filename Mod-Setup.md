@@ -23,7 +23,7 @@ The `mod.json` file will be updated automatically with the new additions.
 
 ### Other Options
 - `+name <text>` — Sets the name of the mod the `mod.json` and `README.md`. In-game the mod will be referred to as this name.
-- `+version <version>` — Sets the mod's version in the `mod.json`. You can currently put anything in here, but we recommend following [semver](https://semver.org/) in case the value is eventually restricted.
+- `+version <version>` — Sets the mod's version in the `mod.json` and `README.md`. You can currently put anything in here, but we recommend following [semver](https://semver.org/) in case the value is eventually restricted.
 - `+description <text>` — Sets the description of the mod in the `mod.json`. The description will appear in-game as a tooltip when a user hovers over the mod.
 - `+author <text>` — Sets the author(s) of the mod in the `mod.json`. This will appear in the same tooltip.
 - `+className <text>` — Sets the name of the mod class in `src/Mod.ts`.
