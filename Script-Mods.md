@@ -4,7 +4,7 @@ Wayward is written in [TypeScript](https://www.typescriptlang.org/index.html), a
 <sup>This section will use Windows. For general examples with macOS and Linux, see the [Mod Setup Examples](./-mod-create-&-update#example-usage).</sup>
 ```bat
 cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
-"../wayward.cmd" +mod create HelloWorld +script
+..\wayward.cmd +mod create HelloWorld +script
 ```
 Example output:
 ```
