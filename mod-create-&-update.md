@@ -26,7 +26,8 @@ The `mod.json` file will be updated automatically with the new additions.
 - `+version <version>` — Sets the mod's version in the `mod.json` and `README.md`. You can currently put anything in here, but we recommend following [semver](https://semver.org/) in case the value is eventually restricted.
 - `+description <text>` — Sets the description of the mod in the `mod.json`. The description will appear in-game as a tooltip when a user hovers over the mod.
 - `+author <text>` — Sets the author(s) of the mod in the `mod.json`. This will appear in the same tooltip.
-- `+className <text>` — Sets the name of the mod class in `src/Mod.ts`.
+- `+classFile <text>` — Sets the name of the Typescript mod file, by default `src/Mod.ts`. Example `+classFile thing/cool/ModFile` becomes `src/thing/cool/ModFile.ts`. This is reflected in the `mod.json`.
+- `+className <text>` — Sets the name of the mod class in the Typescript mod file.
 
 ## +mod update
 `wayward.cmd +mod update <path>`  
@@ -43,6 +44,6 @@ Updates your mod to the currently-installed Wayward version. This is only useful
     - Linux Example: `cd "/home/USER/.local/share/Steam/steamapps/common/Wayward/mods"`
 
 3. Run a command to create or update a mod in that folder.
-    - Windows Example: `"../wayward.cmd" +mod create MyCoolMod +script`
-    - macOS Example: `"../Wayward.app/Contents/MacOS/Electron" +mod create MyCoolMod +script`
-    - Linux Example: `"../wayward" +mod create MyCoolMod +script`
+    - Windows Example: `..\wayward.cmd +mod create MyCoolMod +script`
+    - macOS Example: `../Wayward.app/Contents/MacOS/Electron +mod create MyCoolMod +script`
+    - Linux Example: `../wayward +mod create MyCoolMod +script`
