@@ -13,3 +13,5 @@ Technically VSCode is not required to build a Wayward mod, but it's highly recom
 Adds schemas (hints, explanations, and errors) for JSON files used in mods.  
 **Install**: Search for "Wayward Schemas" in the "Extensions" tab of VSCode.  
 <sub>If you're not using VSCode, you can feel free to extract our schemas from [the repository](https://github.com/WaywardGame/wayward-schemas) and use them in another editor/IDE.</sub>
+
+# Next: [`+mod create` & `+mod update`](./mod-create-&-update)
