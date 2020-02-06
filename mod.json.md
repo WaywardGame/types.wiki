@@ -70,4 +70,4 @@ Each mod requires at least one kind of content.
 }
 ```
 
-# Next: [mod.json](./mod.json)
+# Next: [Extracting Assets](./Extracting-Wayward-Assets)
