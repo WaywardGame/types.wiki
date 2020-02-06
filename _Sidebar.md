@@ -18,7 +18,7 @@
 - Adding Doodads
 - Adding Creatures
 - Adding Dialogs
-- Actions & Multiplayer
+- [Actions & Multiplayer](./Actions-&-Multiplayer)
 - Event Handlers
 - Injection
 - Inter-mod Registries
