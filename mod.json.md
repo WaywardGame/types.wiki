@@ -70,4 +70,7 @@ Each mod requires at least one kind of content.
 }
 ```
 
-# Next: [Extracting Assets](./Extracting-Wayward-Assets)
+# Next:
+- [Script Mods](./Script-Mods) — Add content or tweak functionality with scripts.
+- [Extracting Assets](./Extracting-Wayward-Assets) — Extracting the images, sounds, and other data from Wayward for reference and tweaking in mods.
+- [Resources & Examples](./Resources-&-Examples) — Help channels and mod examples.
