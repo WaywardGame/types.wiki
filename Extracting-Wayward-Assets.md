@@ -13,3 +13,5 @@ You should already have this installed if you're doing mod development, but just
 
 2. Extract the contents of the file:  
 `asar extract app.asar app`
+
+# Next: [Resources & Examples](./Resources-&-Examples)
