@@ -69,3 +69,5 @@ Each mod requires at least one kind of content.
 	"publishedFileId": "475429614"
 }
 ```
+
+# Next: [mod.json](./mod.json)
