@@ -8,9 +8,9 @@
 **Mod Content**
 - [Scripts](./Script-Mods)
 - [Languages & Extensions](./Languages-&-Extensions)
-- Customizations
-- Image Overrides
-- Stylesheets
+- [Customizations](./Customizations)
+- [Image Overrides](./Image-Overrides)
+- [Stylesheets](./Stylesheets)
 
 **Script Documentation**
 - Registrations
