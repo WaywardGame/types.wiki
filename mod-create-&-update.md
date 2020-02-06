@@ -34,18 +34,19 @@ The `mod.json` file will be updated automatically with the new additions.
 Updates your mod to the currently-installed Wayward version. This is only useful if you have scripts.
 
 # Example Usage
-1. Open a Command Prompt, Terminal, or Shell.
-    - On Windows you can use Command Prompt or Powershell.
-    - On macOS or Linux you can use Terminal or Console.
-
-2. Navigate to your Wayward installation's `mods` folder.
+1. Navigate to your Wayward installation's `mods` folder.
     - Windows Example: `cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"`
     - macOS Example: `cd "/Users/USER/Library/Application Support/Steam/SteamApps/common/Wayward/mods"`
     - Linux Example: `cd "/home/USER/.local/share/Steam/steamapps/common/Wayward/mods"`
 
-3. Run a command to create or update a mod in that folder.
-    - Windows Example: `..\wayward.cmd +mod create MyCoolMod +script`
-    - macOS Example: `../Wayward.app/Contents/MacOS/Electron +mod create MyCoolMod +script`
-    - Linux Example: `../wayward +mod create MyCoolMod +script`
+2. Create or navigate to the subfolder where your mod will be stored.
+    - For example, `Wayward/mods/MyCoolMod`
+
+3. Open the folder in VSCode or navigate to it in any terminal application, depending on your OS.
+
+4. Run a command to create or update the mod.
+    - Windows Example: `..\..\wayward.cmd +mod create . +script`
+    - macOS Example: `../../Wayward.app/Contents/MacOS/Electron +mod create . +script`
+    - Linux Example: `../../wayward +mod create . +script`
 
 # Next: [mod.json](./mod.json)
