@@ -7,7 +7,7 @@
 
 **Mod Content**
 - [Scripts](./Script-Mods)
-- Languages & Extensions
+- [Languages & Extensions](./Languages-&-Extensions)
 - Customizations
 - Image Overrides
 - Stylesheets
