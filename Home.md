@@ -9,3 +9,5 @@ Wayward uses a combination of HTML, CSS, JavaScript, and WebGL (shaders) for all
 1. Wayward modding support is Early Access (or beta), just like Wayward itself. Many things will change and improve over time. Let us know any issues you run into or if you have any ideas for us.
 2. This guide is only tailored towards building TypeScript mods for Wayward.
     - Although you can technically mod Wayward with normal JS, it will not be particularly pleasant, so we do not recommend it.
+
+## Next: [Prerequisites](./Prerequisites)
