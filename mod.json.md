@@ -70,7 +70,6 @@ Note: We reserve the right to update tags on our end in order to prevent abuse a
 This property is the Steam Workshop identification for your mod, and, after publishing, it will match the `id` shown in your mod's Workshop URL. Do not set this property manually.
 
 # Full Example
-<sup>This example shows every single property.</sup>
 ```json
 {
 	"name": "Example Mod",
