@@ -3,60 +3,86 @@ The `mod.json` file contains all the metadata for a mod. It describes the mod, i
 # Required Properties
 
 #### `name`
+The name of the mod as it will appear in-game. The names of [registrations](./Registrations) will also use this property. For example, if your mod's name is "Cool Mod" and you register an item called "AmazingThingy", the name generated will be "ModCoolModAmazingThingy".
 
 #### `description`
+The description of your mod. This will appear in the mods menu.
 
 #### `version`
+The version of your mod. This will appear in the mods menu, but has no further internal use. However, you may use it in your mod's scripts to save versioned data.
 
 #### `author`
+The mod author's name. This will appear in the mods menu, and can be any string, so you can provide multiple names if need be.
 
 # Content Properties
 Each mod requires at least one kind of content. 
 
 ## Script Properties
+[Script mods](./Script-Mods) are the main way to add content and tweak functionality in Wayward. To implement a script mod, you may use the following properties:
 
 #### `file` (required for scripts)
+The path to the JavaScript file that your `Mod` class is in. For example, if your mod TypeScript file is `src/Mod.ts` and your output file is `out/Mod.js`, you will want `out/Mod` here.
 
 #### `waywardVersion` (required for scripts)
+The version of Wayward that this mod is using. This is a required property, but you should never need to set it yourself. Instead, the property will be set automatically when you use the [`+mod create` or `+mod update` commands](./mod-create-&-update). The command will install Wayward's type definitions (matching the version of Wayward you have installed) and set this `waywardVersion` property to the version's name.
 
 #### `multiplayer`
+Whether the mod is compatible with multiplayer. You may set it to any of the following:
+- `clientside` — This mod only impacts things on the client's side; basically, the mod can be installed and enabled on clients without servers or other players also needing to have the mod installed. For example, mods that tweak the UI.
+- `compatible` — This mod is compatible for multiplayer. Both clients and servers will need the mod to be installed.
+- `serverside` — This mod can only run on dedicated servers.
+- `incompatible` (**default**) — This mod is not compatible with multiplayer and must be disabled for it.
+
+For information on how to make your mod multiplayer-compatible, see [Actions & Multiplayer](./Actions-&-Multiplayer).
 
 #### `allowUnlockingMilestones`
+Whether this mod allows unlocking milestones. Defaults to `false`.
 
 #### `unloadable`
+Whether this mod is "unloadable". Defaults to `false`. Non-unloadable mods cannot be removed from save games without errors potentially occurring. You'd want this to be `true` if you don't register any content or do anything else that will require the mod's presence on every load.
 
 ## Other Content Properties
 
 #### `languages`
+An array of paths to [language files](./Languages-&-Extensions). Example: `[ "lang/english" ]`
 
 #### `customizations`
+Set this to `true` if your mod provides a [`customizations.json` file](./Customizations).
 
 #### `imageOverrides`
+Set this to `true` if your mod provides a [`imageOverrides.json` file](./Image-Overrides).
 
 #### `stylesheets`
+An array of paths to [CSS Stylesheets](./Stylesheets). Example: `[ "css/index" ]`
 
 # Other Properties
 
 #### `dependencies`
+An array of `publishedFileId`s of other mods that your mod requires in order to work. If these dependencies are not enabled, your mod cannot be enabled.
 
 #### `tags`
+An array of tags for the mod. See [Workshop Tags](./Workshop-Tags) for a list of all tags. 
+
+Note: Some tags are automatically applied by the game depending on the content types your mod provides.  
+Note: We reserve the right to update tags on our end in order to prevent abuse and miscategorization. 
 
 #### `publishedFileId`
+This property is the Steam Workshop identification for your mod, and, after publishing, it will match the `id` shown in your mod's Workshop URL. Do not set this property manually.
 
 # Full Example
 <sup>This example shows every single property.</sup>
 ```json
 {
-	"name": "Hello World",
-	"description": "Says 'Hello World' in the console.",
+	"name": "Example Mod",
+	"description": "This is an example mod that uses every property.",
 	"version": "1.0.0",
 	"author": "Yuudaari",
 	
-	"dependencies": [ "475429613" ],
+	"dependencies": [ "474819610" ],
 	"tags": [ "User Interface" ],
 
 	"file": "out/Mod",
-	"waywardVersion": "2.8.0-beta",
+	"waywardVersion": "2.8.4-beta",
 	"multiplayer": "clientside",
 	"unloadable": true,
 	"allowUnlockingMilestones": true,
@@ -66,7 +92,7 @@ Each mod requires at least one kind of content.
 	"stylesheets": [ "style/mod" ],
 	"imageOverrides": true,
 	
-	"publishedFileId": "475429614"
+	"publishedFileId": "474819583"
 }
 ```
 
