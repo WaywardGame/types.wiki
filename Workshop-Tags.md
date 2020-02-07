@@ -1,4 +1,4 @@
-The following is a list of all valid tags for mods when uploading to the workshop, and what they mean. Note that tags may be updated on our end to prevent abuse and miscategorization. 
+The following is a list of all valid tags for mods when uploading to the workshop, and what they mean. We reserve the right to update tags on our end in order to prevent abuse and miscategorization. 
 
 ## [Item](https://steamcommunity.com/workshop/browse/?appid=379210&requiredtags%5B%5D=Item)
 
