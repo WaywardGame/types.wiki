@@ -97,5 +97,8 @@ This property is the Steam Workshop identification for your mod, and, after publ
 
 # Next:
 - [Script Mods](./Script-Mods) — Add content or tweak functionality with scripts.
-- [Extracting Assets](./Extracting-Wayward-Assets) — Extracting the images, sounds, and other data from Wayward for reference and tweaking in mods.
+- [Languages & Extensions](./Languages-&-Extensions) — Add new languages or tweak existing ones.
+- [Customizations](./Customizations) — Add new hair colors, skin tones, and hairstyles to the game.
+- [Image Overrides](./Image-Overrides) — Replace images in the game with your own.
+- [Stylesheets](./Stylesheets) — Add new CSS to the game in order to change the appearance of the UI.
 - [Resources & Examples](./Resources-&-Examples) — Help channels and mod examples.
