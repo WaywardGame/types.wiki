@@ -3,7 +3,7 @@ The `mod.json` file contains all the metadata for a mod. It describes the mod, i
 # Required Properties
 
 #### `name`
-The name of the mod as it will appear in-game. The names of [registrations](./Registrations) will also use this property. For example, if your mod's name is "Cool Mod" and you register an item called "AmazingThingy", the name generated will be "ModCoolModAmazingThingy".
+The name of the mod as it will appear in-game. The names of [registrations](./Registrations) will also use this property. For example, if your mod's name is `Cool Mod` and you register an item called `AmazingThingy`, the name generated will be `ModCoolModAmazingThingy`.
 
 #### `description`
 The description of your mod. This will appear in the mods menu.
