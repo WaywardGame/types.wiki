@@ -13,7 +13,7 @@
 - [Stylesheets](./Stylesheets)
 
 **Script Documentation**
-- Registrations
+- [Registrations](./Registrations)
 - Adding Items
 - Adding Doodads
 - Adding Creatures
