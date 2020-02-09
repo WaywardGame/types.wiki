@@ -25,10 +25,38 @@ A translation is always either a string `"some text here"` or an array of string
 - Entries in the `helpArticle` dictionary are `[Name, Summary, Subtitle, Text]`.
 - Entries in the `humanName` dictionary are actually any number of different names that can be used.
 
-### `pluralizationRules`
+## `pluralizationRules`
+This object contains "pluralization" rules for the language, affecting how nouns are automatically reformatted by the game — how they're pluralized, and what articles are attached.
 
-#### `pluralRules`
-#### `singularRules`
-#### `irregularRules`
-#### `uncountables`
-#### `articleRules`
+### `pluralRules`
+An object containing mappings from a singular noun to a plural noun. In pluralization, if one rule matches, no other rules will be used. 
+
+### `singularRules`
+An object containing mappings from a plural noun to a singular noun. 
+
+### `irregularRules`
+An array containing 2-length tuples of a singular noun and its plural form, for the game to translate between.
+
+### `uncountables`
+An object containing nouns that are not "countable" — IE, their singular and plural forms are identical.
+
+
+
+### `articleRules`
+When including a noun in a sentence, sometimes an article is attached. Using English as an example, this is "a" and "an", depending on whether or not the first sound in the word is a consonant sound or a vowel sound. In the default English language, we the following rules:
+```json
+"articleRules": [
+	[1, "/^(?=[aeiou])/", "an "],
+	[1, "/^(?![aeiou])/", "a "]
+]
+```
+
+In other words, this property takes an array of article rules, where an article rule is a 3-length tuple of:
+1. The "count" that this article rule should be applied to:
+    - An exact count — for example, `0`, `1`, `20` etc
+    - Any number at least a given value — for example, `{ min: 5 }`
+    - Any number between a given minimum and maximum, inclusive — for example, `{ min: 5, max: 10 }`
+2. A regular expression determining which nouns to match.
+3. The article to replace the regular expression with when matched.
+
+# [Full Example — The Default English Language](https://github.com/WaywardGame/english-language/blob/master/english.json)
