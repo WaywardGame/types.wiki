@@ -44,7 +44,18 @@ Whether this mod is "unloadable". Defaults to `false`. Non-unloadable mods canno
 ## Other Content Properties
 
 #### `languages`
-An array of paths to [language files](./Languages-&-Extensions). Example: `[ "lang/english" ]`
+An array of paths to [language JSON files](./Languages-&-Extensions). 
+- Ending the path in the `.json` extension is unnecessary.
+
+Example: 
+```json
+"languages": [
+    "lang/english",
+    "lang/slkdjfas/laksdfj.json"
+]
+```
+
+This example would load the [language JSON files](./Languages-&-Extensions) `<modname>/lang/english.json` and `<modname>/lang/slkdjfas/laksdfj.json`. I'm sure that second one would make the game much more accessible for any space aliens playing Wayward.
 
 #### `customizations`
 Set this to `true` if your mod provides a [`customizations.json` file](./Customizations).
@@ -53,7 +64,18 @@ Set this to `true` if your mod provides a [`customizations.json` file](./Customi
 Set this to `true` if your mod provides a [`imageOverrides.json` file](./Image-Overrides).
 
 #### `stylesheets`
-An array of paths to [CSS Stylesheets](./Stylesheets). Example: `[ "css/index" ]`
+An array of paths to [CSS Stylesheets](./Stylesheets). 
+- Ending the path in the `.css` extension is unnecessary.
+
+Example: 
+```json
+"stylesheets": [
+    "css/index",
+    "css/foo/bar.css"
+]
+```
+
+This example would load the [CSS Stylesheets](./Stylesheets) `<modname>/css/index.css` and `<modname>/css/foo/bar.css`.
 
 # Other Properties
 
