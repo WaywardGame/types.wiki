@@ -60,3 +60,10 @@ In other words, this property takes an array of article rules, where an article 
 3. The article to replace the regular expression with when matched.
 
 # [Full Example — The Default English Language](https://github.com/WaywardGame/english-language/blob/master/english.json)
+
+# Next:
+- [Script Mods](./Script-Mods) — Add content or tweak functionality with scripts.
+- [Customizations](./Customizations) — Add new hair colors, skin tones, and hairstyles to the game.
+- [Image Overrides](./Image-Overrides) — Replace images in the game with your own.
+- [Stylesheets](./Stylesheets) — Add new CSS to the game in order to change the appearance of the UI.
+- [Resources & Examples](./Resources-&-Examples) — Help channels and mod examples.
