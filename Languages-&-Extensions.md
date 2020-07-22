@@ -59,7 +59,7 @@ In other words, this property takes an array of article rules, where an article 
 2. A regular expression determining which nouns to match.
 3. The article to replace the regular expression with when matched.
 
-# [Full Example — The Default English Language](https://github.com/WaywardGame/english-language/blob/master/english.json)
+## [Full Example — The Default English Language](https://github.com/WaywardGame/english-language/blob/master/english.json)
 
 # Next:
 - [Script Mods](./Script-Mods) — Add content or tweak functionality with scripts.
