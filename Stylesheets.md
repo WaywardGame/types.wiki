@@ -9,7 +9,7 @@ You'll probably want to understand a bit about how CSS works before attempting t
 
 3. Look at the Elements panel. The highlighted part should be the HTML definition of the UI element you clicked. Basically, the entire UI for the game is made up of these HTML elements, and then the HTML is "styled" with CSS.
 
-4. Look at the Styles panel. The rules and rulesets that appear in this panel are the ones applied to the HTML element you have highlighted in the Elements panel. Here's an example of what you might see:
+4. Look at the Styles panel. The rule that appear in this panel are the ones applied to the HTML element you have highlighted in the Elements panel. Here's an example of a style rule you might see:
 ```css
 .screen {
     position: fixed;
@@ -18,21 +18,20 @@ You'll probably want to understand a bit about how CSS works before attempting t
     z-index: 100;
 }
 ```
-- Everything within the curly brackets `{}` is the "ruleset".
-- `.screen` is the "selector". This is how it chooses which HTML elements each ruleset should apply to.
-- `<property>: <value>;` is a "rule".
+- Everything within the curly brackets `{}` are the "properties". Properties are formatted like: `<property>: <value>;`
+- `.screen` is the "selector". This is how it chooses which HTML elements each rule should apply to.
 
-5. Try adding a new rule, for example `background-color: red;` should set the background colour of the HTML element to red.
-    - If you add it to a ruleset that targets multiple elements, all the matching elements will gain a red background. 
-    - If you add it to the ruleset of the `element.style` selector at the top of the list, only that single element will gain the red background.
+5. Try adding a new property, for example `background-color: red;` should set the background colour of the HTML element to red.
+    - If you add it to a rule that targets multiple elements, all the matching elements will gain a red background. 
+    - If you add it to the rule of the `element.style` selector at the top of the list, only that single element will gain the red background.
 
 6. One thing that can be useful for figuring out the styles you want to add without having to reload the game is to use the "Inspector Stylesheet" feature of the DevTools. Click the "New Style Rule" button in the Style panel of the DevTools, it's a plus icon in the upper-right corner.
 
-7. Edit the selector and add new rules to your ruleset, until everything's working as you like. Then click where it says "inspector-stylesheet:n" on the side. This will bring you to the "Sources" panel, which contains a fully-formatted CSS file that you can copy and paste into a `.css` file in your mod!
+7. Edit the selector and add new properties to your rule, until everything's working as you like. Then click where it says "inspector-stylesheet:n" on the right of your selector. This will bring you to the "Sources" panel, which contains a fully-formatted CSS file that you can copy and paste into a `.css` file in your mod!
 
 8. Create a CSS Stylesheet for your mod by creating a `.css` file in your mod directory and [adding the path to the `"stylesheets"` array in your `mod.json`](https://github.com/WaywardGame/types/wiki/mod.json#stylesheets).
 
-9. Add a ruleset to your stylesheet.
+9. Add a rule to your stylesheet.
 ```css
 * {
     font-family: "Comic Sans" !important; /* yep, I went there */
