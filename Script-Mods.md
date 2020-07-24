@@ -1,7 +1,9 @@
 Wayward is written in [TypeScript](https://www.typescriptlang.org/index.html), a strongly-typed superset of JavaScript. This means that mods will use TypeScript as well, working against the base-game code.
 
-# Setting Up a Script Mod
-<sup>This section will use Windows. For general examples with macOS and Linux, see the [Mod Setup Examples](./-mod-create-&-update#example-usage).</sup>
+<sup>This guide will use Windows for commands. For command examples with macOS and Linux, see the [Mod Setup Examples](./-mod-create-&-update#example-usage).</sup>
+
+# Setting up a script mod
+In a console, simply run a command to set up your mod. For more information on this command, see [this guide](./-mod-create-&-update)
 ```bat
 cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
 ..\wayward.cmd +mod create HelloWorld +script
@@ -15,10 +17,13 @@ README.md: created
 .gitignore: created
 mod.json: merged new properties
 Initialized mod
-Updating types version...
-Updated to 2.8.0-beta
+Checking/updating types version...
+Now on types version 2.9.0-beta
 ```
 
+This command automatically sets up your new mod to work with the latest version of Wayward.
+
+## What gets generated?
 In the `mods` folder, you should now see a `HelloWorld` folder which contains the following folders and files:
 ```
 node_modules
@@ -48,6 +53,30 @@ This "readme" is a markdown file for your mod. Usually you use a file like this 
 
 #### `tsconfig.json`
 Used to compile your TypeScript code. For more on `tsconfig.json`, see the [official TypeScript documentation](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html).
+
+# Updating to a new Wayward version
+
+Changing your mod to use a different Wayward version is easy, all it takes is a single command after switching to the version you want to use.
+
+## Switching Wayward versions
+
+- If you want to update your mod to the latest version, simply update Wayward on Steam, then run the above command.
+- If you want to make a mod for an older version of Wayward, [switch to an older branch (at least 2.8.0)](https://steamcommunity.com/sharedfiles/filedetails/?id=721479594), then run the above command.
+- If you want to make a mod that works with the development version of Wayward, [switch to the Development Branch](https://steamcommunity.com/sharedfiles/filedetails/?id=721479594), then run the above command.
+
+## Updating to the installed version
+In a console, run commands such as:
+```bat
+cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
+..\wayward.cmd +mod update HelloWorld
+```
+Example output:
+```
+Checking/updating types version...
+tsconfig.json: updated target to es2019
+Now on types version 2.9.0-beta
+```
+
 
 # "Hello World" Example
 
