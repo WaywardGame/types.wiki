@@ -13,11 +13,11 @@ Setting up a Wayward mod is relatively straightforward. This was the case before
 Generates a mod from scratch, or generates new content templates in an existing mod. The command must be run with at least one content type argument.
 
 ### Content Types
-- `+script` — Generates a script. This includes a TypeScript mod class `src/Mod.ts` and a `tsconfig.json`.
-- `+language` — Generates a language at `lang/english.json` by default.
-- `+customizations` — Generates customizations at `customizations.json`.
-- `+imageOverrides` — Generates image overrides at `imageOverrides.json`.
-- `+stylesheet` — Generates a stylesheet at `style/mod.css`.
+- `+script` — Generates a [script](./Script-Mods). This includes a TypeScript mod class `src/Mod.ts` and a `tsconfig.json`.
+- `+language` — Generates a [language](./Languages-&-Extensions) at `lang/english.json` by default.
+- `+customizations` — Generates [customizations](./Customizations) at `customizations.json`.
+- `+imageOverrides` — Generates [image overrides](./Image-Overrides) at `imageOverrides.json`.
+- `+stylesheet` — Generates a [stylesheet](./Stylesheets) at `style/mod.css`.
 
 The `mod.json` file will be updated automatically with the new additions.
 
@@ -31,7 +31,7 @@ The `mod.json` file will be updated automatically with the new additions.
 
 ## +mod update
 `wayward.cmd +mod update <path>`  
-Updates your mod to the currently-installed Wayward version. This is only useful if you have scripts.
+Updates your mod to the currently-installed Wayward version. This is only useful if you have scripts. For more information, see the [Script Mods guide](./Script-Mods#updating-to-a-new-wayward-version).
 
 # Example Usage
 1. Navigate to your Wayward installation's `mods` folder.
