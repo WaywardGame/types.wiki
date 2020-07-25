@@ -4,10 +4,29 @@ All translations are passed through Wayward's "interpolation" system. This syste
 
 A segment in Wayward is defined as the string between an opening curly brace `{` and a closing curly brace `}`. For example, valid segments include `{0}`, `{0?{0}}`, `{DictionaryId:TranslationId}`.
 
-The following is a list of all segments:
+## Table of Contents
+##### Basics
+- [Argument Segment](#argument-segment)
+- [Conditional Segment](#conditional-segment)
+- [Escape Segment](#escape-segment)
+##### Formatting
+- [Color Segment](#color-segment)
+- [Bold Segment](#bold-segment)
+- [Italic Segment](#italic-segment)
+- [Underline Segment](#underline-segment)
+- [Heading Segment](#heading-segment)
+- [List Segment](#list-segment)
+- [Number Segment](#number-segment)
+- [Noun Reformatting Segment](#noun-reformatting-segment)
+##### Content
+- [Bindings Segment](#bindings-segment)
+- [Translation Segment](#translation-segment)
+- [Conditional Translation Segment](#conditional-translation-segment)
 
 
-## Argument Segment
+## Basics
+
+### Argument Segment
 Arguments: `["Joe", "world"]`
 | Translation | Result |
 | --- | --- |
@@ -33,7 +52,7 @@ Arguments: `["some other value here", { firstName: "Joe", lastName: "Cool" }]`
 | `"Hello, {1.firstName} {1.lastName}!"` | `"Hello, Joe Cool!"` |
 
 
-## Conditional Interpolation
+### Conditional Segment
 Translation: `"I {likesVeggies?love:hate} vegetables!"`
 | Arguments | Result |
 | --- | --- |
@@ -59,7 +78,7 @@ Translation: `"I like animals.{favoriteAnimal? My favorite animal is a {favorite
 | `[{ favoriteAnimal: "fox" }]` | `"I like animals. My favorite animal is a fox!"` |
 
 
-## Escape Segment
+### Escape Segment
 
 Say you want to include curly braces or other content which normally would be interpolated. When that is the case, you can "escape" it.
 
@@ -67,3 +86,40 @@ Translation: `"Argument 0 is {0}. Escaped: {{Argument 0 is {0}.}}"`
 | Arguments | Result |
 | --- | --- |
 | `["foo"]` | `"Argument 0 is foo. Escaped: Argument 0 is {0}."` |
+
+
+## Formatting
+
+### Color Segment
+
+
+### Bold Segment
+
+
+### Italic Segment
+
+
+### Underline Segment
+
+
+### Heading Segment
+
+
+### List Segment
+
+
+### Number Segment
+
+
+### Noun Reformatting Segment
+
+
+## Content
+
+### Bindings Segment
+
+
+### Translation Segment
+
+
+### Conditional Translation Segment
