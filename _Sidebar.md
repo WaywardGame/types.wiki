@@ -4,6 +4,7 @@
 - [mod.json](./mod.json)
 - [Extracting Assets](./Extracting-Wayward-Assets)
 - [Resources & Examples](./Resources-&-Examples)
+- [Frequently Asked Questions](./Frequently-Asked-Questions)
 
 **Mod Content**
 - [Scripts](./Script-Mods)
