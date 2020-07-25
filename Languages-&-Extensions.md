@@ -1,6 +1,6 @@
 Wayward's language JSON files are used to provide new languages. They are also used to extend/tweak existing languages, such as changing the default translations for things in existing languages (sort of like a language patch) and translating new content that is added.
 
-## Creating or initializing language JSON files
+## Generating language JSON template files with `+mod create`
 
 In a console, simply run a command to set up a language in your mod. For more information on this command, see [this guide](./-mod-create-&-update).
 ```bat
