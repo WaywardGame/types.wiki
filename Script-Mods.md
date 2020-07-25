@@ -3,7 +3,7 @@ Wayward is written in [TypeScript](https://www.typescriptlang.org/index.html), a
 <sup>This guide will use Windows for commands. For command examples with macOS and Linux, see the [Mod Setup Examples](./-mod-create-&-update#example-usage).</sup>
 
 # Setting up a script mod
-In a console, simply run a command to set up your mod. For more information on this command, see [this guide](./-mod-create-&-update)
+In a console, simply run a command to set up your mod. For more information on this command, see [this guide](./-mod-create-&-update).
 ```bat
 cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
 ..\wayward.cmd +mod create HelloWorld +script
