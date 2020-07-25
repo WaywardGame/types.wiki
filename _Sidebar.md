@@ -9,7 +9,7 @@
 **Mod Content**
 - [Scripts](./Script-Mods)
 - [Languages & Extensions](./Languages-&-Extensions)
-  - [Translation Interpolation](./String-Interpolation)
+  - [Translation Interpolation](./Translation-Interpolation)
 - [Customizations](./Customizations)
 - [Image Overrides](./Image-Overrides)
 - [Stylesheets](./Stylesheets)
