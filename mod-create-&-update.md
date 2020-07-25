@@ -14,10 +14,10 @@ Generates a mod from scratch, or generates new content templates in an existing 
 
 ### Content Types
 - `+script` — Generates a [script](./Script-Mods). This includes a TypeScript mod class `src/Mod.ts` and a `tsconfig.json`.
-- `+language` — Generates a [language](./Languages-&-Extensions) at `lang/english.json` by default.
+- `+language` — Generates a [language](./Languages-&-Extensions) at `lang/english.json` by default. Any additional arguments passed after this (before the next +switch) are used as a replacement path (instead of `lang/english.json`).
 - `+customizations` — Generates [customizations](./Customizations) at `customizations.json`.
 - `+imageOverrides` — Generates [image overrides](./Image-Overrides) at `imageOverrides.json`.
-- `+stylesheet` — Generates a [stylesheet](./Stylesheets) at `style/mod.css`.
+- `+stylesheet` — Generates a [stylesheet](./Stylesheets) at `style/mod.css`. Any additional arguments passed after this (before the next +switch) are used as a replacement path (instead of `style/mod.css`).
 
 The `mod.json` file will be updated automatically with the new additions.
 
