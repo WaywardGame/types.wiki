@@ -1,5 +1,13 @@
 Wayward's language JSON files are used to provide new languages. They are also used to extend/tweak existing languages, such as changing the default translations for things in existing languages (sort of like a language patch) and translating new content that is added.
 
+## Creating or initializing language JSON files
+
+In a console, simply run a command to set up a language in your mod. For more information on this command, see [this guide](./-mod-create-&-update).
+```bat
+cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
+..\wayward.cmd +mod create HelloWorld +language
+```
+
 ## Required Properties
 
 ### `name` or `extends`
