@@ -2,6 +2,14 @@ The `customizations.json` file allows you to provide extra customizations for ch
 
 The file is not required, and will only be loaded if you [set the `customizations` property of your `mod.json` to `true`](https://github.com/WaywardGame/types/wiki/mod.json#customizations).
 
+## Initializing customizations with `+mod create`
+
+In a console, simply run a command to set up customizations in your mod. For more information on this command, see [this guide](./-mod-create-&-update).
+```bat
+cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
+..\wayward.cmd +mod create HelloWorld +customizations
+```
+
 ## Example
 ```json
 {
