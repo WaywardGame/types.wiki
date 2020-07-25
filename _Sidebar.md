@@ -9,12 +9,13 @@
 **Mod Content**
 - [Scripts](./Script-Mods)
 - [Languages & Extensions](./Languages-&-Extensions)
-  - [String Interpolation](./String-Interpolation)
+  - [Translation Interpolation](./String-Interpolation)
 - [Customizations](./Customizations)
 - [Image Overrides](./Image-Overrides)
 - [Stylesheets](./Stylesheets)
 
 **Script Documentation**
+- [Using Translations](./Using-Translations)
 - [Registrations](./Registrations)
 - Adding Items
 - Adding Doodads
