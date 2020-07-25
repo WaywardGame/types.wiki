@@ -2,6 +2,12 @@ The `imageOverrides.json` file allows you to override default graphics in the ga
 
 The file is not required, and will only be loaded by [setting the `imageOverrides` property of your `mod.json` to `true`]().
 
+## Initializing image overrides with `+mod create`
+In a console, simply run a command to set up image overrides in your mod. For more information on this command, see this guide.
+
+cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
+..\wayward.cmd +mod create HelloWorld +imageOverrides
+
 ## Example
 ```json
 [
