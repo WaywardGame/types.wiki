@@ -1,5 +1,12 @@
 You can add new stylesheets to Wayward in order to make your UI appear the exact way you want it to, or to tweak Wayward's existing UI.
 
+# Generating CSS stylesheet templates with `+mod create`
+In a console, simply run a command to set up a stylesheet in your mod. For more information on this command, see [this guide](./-mod-create-&-update).
+```bat
+cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
+..\wayward.cmd +mod create HelloWorld +stylesheet
+```
+
 # CSS Starter Guide
 You'll probably want to understand a bit about how CSS works before attempting this. Some basic hints, if you want to give it a whirl anyway:
 
