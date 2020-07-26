@@ -27,65 +27,59 @@ A segment in Wayward is defined as the string between an opening curly brace `{`
 ## Basics
 
 ### Argument Segment
-Arguments: `["Joe", "world"]`
-| Translation | Result |
-| --- | --- |
-| `"Hello, {0}!"` | `"Hello, Joe!"` |
-| `"Hello, {1}!"` | `"Hello, world!"` |
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Hello, {0}!"` | `"Joe"`, `"world"` | `"Hello, Joe!"` |
+| `"Hello, {1}!"` | `"Joe"`, `"world"` | `"Hello, world!"` |
 
 If the first argument is an object, you can print the values from the object rather than the object itself:
 
-Arguments: `[{ firstName: "Joe", lastName: "Cool" }]`
-| Translation | Result |
-| --- | --- |
-| `"Hello, {firstName}!"` | `"Hello, Joe!"` |
-| `"Hello, Mr. {lastName}!"` | `"Hello, Mr. Cool!"` |
-| `"Hello, {firstName} {lastName}!"` | `"Hello, Joe Cool!"` |
+Arguments: 
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Hello, {firstName}!"` | `{ firstName: "Joe", lastName: "Cool" }` | `"Hello, Joe!"` |
+| `"Hello, Mr. {lastName}!"` | `{ firstName: "Joe", lastName: "Cool" }` | `"Hello, Mr. Cool!"` |
+| `"Hello, {firstName} {lastName}!"` | `{ firstName: "Joe", lastName: "Cool" }` | `"Hello, Joe Cool!"` |
 
 If you want to get values from an object that is not the first argument, you can specify which argument you want with the "index". The index starts at `0`, so the second argument would be at index `1`:
 
-Arguments: `["some other value here", { firstName: "Joe", lastName: "Cool" }]`
-| Translation | Result |
-| --- | --- |
-| `"Hello, {1.firstName}!"` | `"Hello, Joe!"` |
-| `"Hello, Mr. {1.lastName}!"` | `"Hello, Mr. Cool!"` |
-| `"Hello, {1.firstName} {1.lastName}!"` | `"Hello, Joe Cool!"` |
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Hello, {1.firstName}!"` | other value, `{ firstName: "Joe", lastName: "Cool" }` | `"Hello, Joe!"` |
+| `"Hello, Mr. {1.lastName}!"` | other value, `{ firstName: "Joe", lastName: "Cool" }` | `"Hello, Mr. Cool!"` |
+| `"Hello, {1.firstName} {1.lastName}!"` | other value, `{ firstName: "Joe", lastName: "Cool" }` | `"Hello, Joe Cool!"` |
 
 
 ### Conditional Segment
-Translation: `"I {likesVeggies?love:hate} vegetables!"`
-| Arguments | Result |
-| --- | --- |
-| `[{ likesVeggies: true }]` | `"I love vegetables!"` |
-| `[{ likesVeggies: false }]` | `"I hate vegetables!"` |
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"I {likesVeggies?love:hate} vegetables!"` | `{ likesVeggies: true }` | `"I love vegetables!"` |
+| `"I {likesVeggies?love:hate} vegetables!"` | `{ likesVeggies: false }` | `"I hate vegetables!"` |
 
 JavaScript has the concept of "truthy" and "falsy" values, where "falsy" values are `false`, `null`, `undefined`, `0`, `NaN`, and `""`, and "truthy" values are all others. The conditional interpolation takes an argument and, if it's a truthy value, uses the string before the `:`. If it's a falsy value, it uses the string *after* the `:`.
 
 You can combine the argument interpolation and the conditional interpolation to produce strings such as the following:
 
-Translation: `"I ate {donutsEaten?{donutsEaten}:no} donuts!"`
-| Arguments | Result |
-| --- | --- |
-| `[{ donutsEaten: 0 }]` | `"I ate no donuts!"` |
-| `[{ donutsEaten: 5 }]` | `"I ate 5 donuts!"` |
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"I ate {donutsEaten?{donutsEaten}:no} donuts!"` | `{ donutsEaten: 0 }` | `"I ate no donuts!"` |
+| `"I ate {donutsEaten?{donutsEaten}:no} donuts!"` | `{ donutsEaten: 5 }` | `"I ate 5 donuts!"` |
 
 You can also skip the `:` in the conditional segment if you don't need the "or else" text.
 
-Translation: `"I like animals.{favoriteAnimal? My favorite animal is a {favoriteAnimal}!}"`
-| Arguments | Result |
-| --- | --- |
-| `[{}]` | `"I like animals."` |
-| `[{ favoriteAnimal: "fox" }]` | `"I like animals. My favorite animal is a fox!"` |
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"I like animals.{favorite? My favorite's a {favorite}!}"` | `{}` | `"I like animals."` |
+| `"I like animals.{favorite? My favorite's a {favorite}!}"` | `{ favorite: "fox" }` | `"I like animals. My favorite animal is a fox!"` |
 
 
 ### Escape Segment
 
 Say you want to include curly braces or other content which normally would be interpolated. When that is the case, you can "escape" it.
 
-Translation: `"Argument 0 is {0}. Escaped: {{Argument 0 is {0}.}}"`
-| Arguments | Result |
-| --- | --- |
-| `["foo"]` | `"Argument 0 is foo. Escaped: Argument 0 is {0}."` |
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Argument 0 is {0}. Escaped: {{Argument 0 is {0}.}}"` | `"foo"` | `"Argument 0 is foo. Escaped: Argument 0 is {0}."` |
 
 
 ## Formatting
@@ -106,6 +100,27 @@ Translation: `"Argument 0 is {0}. Escaped: {{Argument 0 is {0}.}}"`
 
 
 ### List Segment
+
+Formats a list from all the provided values. List formatting uses the translations:
+- `Misc.ListItemSeparator`
+- `Misc.AAndB`
+- `Misc.AListAndB`
+
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Today I ate {...}"` | `"apples"`, `"bananas"`, `"pears"` | `"Today I ate apples, bananas, and pears."` |
+
+You can also set a custom "concatenator" by providing text after the ellipsis `...`:
+
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Today I ate {...&}"` | `"apples"`, `"bananas"`, `"pears"` | `"Today I ate apples&bananas&pears."` |
+
+You can also format a list from array arguments by specifying the argument location before the ellipsis `...`:
+
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Today I ate {1...}"` | other value, `["apples", "bananas", "pears"]` | `"Today I ate apples, bananas, and pears."` |
 
 
 ### Number Segment
