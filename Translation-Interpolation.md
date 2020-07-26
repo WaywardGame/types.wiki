@@ -69,8 +69,8 @@ You can also skip the `:` in the conditional segment if you don't need the "or e
 
 | Translation | Arguments | Result |
 | --- | --- | --- |
-| `"I like animals.{favorite? My favorite's a {favorite}!}"` | `{}` | `"I like animals."` |
-| `"I like animals.{favorite? My favorite's a {favorite}!}"` | `{ favorite: "fox" }` | `"I like animals. My favorite animal is a fox!"` |
+| `"Animals?{favorite? My favorite's a {favorite}!}"` | `{}` | `"Animals?"` |
+| `"Animals?{favorite? My favorite's a {favorite}!}"` | `{ favorite: "fox" }` | `"Animals? My favorite's a fox!"` |
 
 
 ### Escape Segment
@@ -79,7 +79,7 @@ Say you want to include curly braces or other content which normally would be in
 
 | Translation | Arguments | Result |
 | --- | --- | --- |
-| `"Argument 0 is {0}. Escaped: {{Argument 0 is {0}.}}"` | `"foo"` | `"Argument 0 is foo. Escaped: Argument 0 is {0}."` |
+| `"Arg 0 is {0}. Escaped: {{Arg 0 is {0}.}}"` | `"foo"` | `"Arg 0 is foo. Escaped: Arg 0 is {0}."` |
 
 
 ## Formatting
