@@ -86,6 +86,34 @@ Say you want to include curly braces or other content which normally would be in
 
 ### Color Segment
 
+<sub>Note: The examples in this section cannot contain colors due to the limitations of GitHub markdown, so you'll have to use your imagination.</sub>
+
+The color segment is signified with a leading `#`, and the text to colorize is signified with a colon `:`.
+
+You can specify a hex color with the segment. If you do a hex color, it can be in the format `RGB`, `RRGGBB`, `RGBA`, or `RRGGBBAA`. 
+
+| Translation | Result |
+| --- | --- |
+| `"{#f00:This text will be red.}"` | `"This text will be red."` |
+
+You can also specify CSS variables. If you do a CSS variable color, it must begin with `--`.
+
+To see all CSS variables defined, see: [Viewing a full list of CSS variables](./Stylesheets#viewing-a-full-list-of-css-variables)
+
+| Translation | Result |
+| --- | --- |
+| `"{#--color-bad:This text will be red.}"` | `"This text will be red."` |
+| `"{#--color-good:This text will be lime.}"` | `"This text will be lime."` |
+
+Finally, no matter what you provide for the color value, you can also interpolate within it. For example, you can reference a color variable using an argument as part of the color variable's name.
+
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"{#{0}:This text will be blue.}"` | `"00f"` | `"This text will be blue."` |
+| `"{#{0}:This text will be green.}"` | `"00ff00"` | `"This text will be green."` |
+| `"{#--color-npc-{0}:This text will be red.}"` | `"hostile"` | `"This text will be red."` |
+| `"{#--color-npc-{0}:This text will be green.}"` | `"friendly"` | `"This text will be green."` |
+
 
 ### Bold Segment
 
