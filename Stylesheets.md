@@ -84,6 +84,17 @@ Have you ever wondered how Wayward's UI scaling is done? These variables are the
 - `--transition-speed-in`, `--transition-speed-fast` — 0.1 seconds
 - `--transition-speed-0` — 0 seconds
 
+## Viewing a full list of CSS variables
+
+1. Open the DevTools by enabling Developer Mode (in the Developer section of the Options menu) and hitting "Toggle Developer Tools".
+
+2. Go to the "Elements" panel.
+
+3. Find the `<html>` element. Click on it.
+
+4. In the "Styles" panel, which should be viewable at the same time as the "Elements" panel, find all rules that target `:root`.
+    - Any CSS variables in here that have a little colored square next to them are color variables.
+
 # Full Example: [Debug Tools](https://github.com/WaywardGame/debugtools)
 
 # Next:
