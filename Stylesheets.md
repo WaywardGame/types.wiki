@@ -52,7 +52,7 @@ For more information see Mozilla Developer Network's [CSS Guide](https://develop
 Most of the CSS variables that get reused over our stylesheets are defined on `:root`, which in this case is the `<html>` element.
 
 ## Colors
-We have a lot of base colors defined for Wayward, split up between our color palette and what we call "reference colors". [Viewing a full list of color variables](#viewing-a-full-list-of-css-variables).
+We have a lot of base colors defined for Wayward, split up between our color palette and what we call "reference colors". See: [Viewing a full list of CSS variables](#viewing-a-full-list-of-css-variables)
 
 ### Color Palette
 Each color definition in the color palette also comes with an associated -r, -g, and -b variable for the individual channels. Generally, you **should not override the color palette colors**, because the game and other mods can depend on certain colors being the way they are.
