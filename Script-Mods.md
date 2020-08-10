@@ -2,6 +2,15 @@ Wayward is written in [TypeScript](https://www.typescriptlang.org/index.html), a
 
 <sup>This guide will use Windows for commands. For command examples with macOS and Linux, see the [Mod Setup Examples](./-mod-create-&-update#example-usage).</sup>
 
+# Table of Contents
+
+1. [Setting up a script mod](#setting-up-a-script-mod)
+    - [What gets generated?](#what-gets-generated)
+2. [Updating to a new Wayward version](#updating-to-a-new-wayward-version)
+    - [Switching Wayward versions](#switching-wayward-versions)
+    - [Updating to the installed version](#updating-to-the-installed-version)
+3. [Hello World Example](#hello-world-example) (todo!)
+
 # Setting up a script mod
 In a console, simply run a command to set up your mod. For more information on this command, see [this guide](./-mod-create-&-update).
 ```bat
