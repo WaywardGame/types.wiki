@@ -8,6 +8,18 @@ cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
 ..\wayward.cmd +mod create HelloWorld +language
 ```
 
+# Table of Contents
+
+- [Required Properties](#required-properties)
+    - [`name` or `extends`](#name-or-extends)
+    - [`dictionaries`](#dictionaries)
+- [`pluralizationRules`](#pluralizationrules)
+    - [`pluralRules`](#pluralrules)
+    - [`singularRules`](#singularrules)
+    - [`irregularRules`](#irregularrules)
+    - [`uncountables`](#uncountables)
+    - [`articleRules`](#articlerules)
+
 ## Required Properties
 
 ### `name` or `extends`
