@@ -7,6 +7,15 @@ cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
 ..\wayward.cmd +mod create HelloWorld +stylesheet
 ```
 
+# Table of Contents
+
+1. [CSS Starter Guide](#css-starter-guide)
+2. [Wayward's CSS Variables](#css-variables)
+    - [Colors](#colors)
+    - [Scale](#scale)
+    - [Other Notable Variables](#other-notable-variables)
+    - [Viewing a full list of CSS variables](#viewing-a-full-list-of-css-variables)
+
 # CSS Starter Guide
 You'll probably want to understand a bit about how CSS works before attempting this. Some basic hints, if you want to give it a whirl anyway:
 
@@ -76,7 +85,7 @@ Have you ever wondered how Wayward's UI scaling is done? These variables are the
 - `height: calc(100px * var(--scale-floor))` — By default, this element will be 100 pixels tall. If the UI scale is set to `2`, the element will be 200 pixels tall. If the UI scale is set to `0.5`, the element's size will be clamped at 100 pixels tall.
 - `left: calc(1000px * var(--scale-floor-quarter))` — By default, this element will be offset by 1000 pixels away from the left side. If the UI scale is set to `2`, the element will be offset by 2000 pixels instead. If the UI scale is set to `0.5`, the offset will be clamped at 750 pixels.
 
-## Other Variables
+## Other Notable Variables
 - `--text-size-normal` — 16 pixels, clamped. (Can't get smaller)
 - `--text-size-heading` — 32 pixels, clamped at 16 pixels.
 - `--text-size-giant` — 48 pixels, clamped at 24 pixels.
