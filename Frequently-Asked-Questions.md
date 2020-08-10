@@ -1,3 +1,12 @@
+# Table of Contents
+
+- [Visual Studio Code is showing errors (even in example mods) and/or cannot compile.](#visual-studio-code-is-showing-errors-even-in-example-mods-andor-cannot-compile)
+- [How do I open the console in-game?](#how-do-i-open-the-console-in-game)
+- [Windows is showing a "You must type a file name." dialog when trying to rename a folder ".vscode".](#windows-is-showing-a-you-must-type-a-file-name-dialog-when-trying-to-rename-a-folder-vscode)
+- [How do I upgrade my mod from version to version?](#how-do-i-upgrade-my-mod-from-version-to-version)
+- [How do I find out the name and path of imports?](#how-do-i-find-out-the-name-and-path-of-imports)
+- [I need more help!!!](#i-need-more-help)
+
 ## Visual Studio Code is showing errors (even in example mods) and/or cannot compile.
 
 This is a common issue you may run into if you have followed this guide in the past but is now showing errors, even when copying over the new example mods/references. TypeScript updates will be a fairly constant thing in Wayward until TypeScript is more mature. It's possible your TypeScript installation is out of date.
