@@ -72,6 +72,28 @@ You can also skip the `:` in the conditional segment if you don't need the "or e
 | `"Animals?{favorite? My favorite's a {favorite}!}"` | `{}` | `"Animals?"` |
 | `"Animals?{favorite? My favorite's a {favorite}!}"` | `{ favorite: "fox" }` | `"Animals? My favorite's a fox!"` |
 
+#### Complex Checks (Added in 2.10.0 "Seafarer+")
+The conditional segment actually supports checking a wider range of things than the truthiness of an argument.
+
+You can actually provide a list of checks:
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"I {love&puppies?love puppies:hate everything}!"` | `{}` | `"I hate everything!"` |
+| `"I {love&puppies?love puppies:hate everything}!"` | `{ love: false, puppies: true }` | `"I hate everything!"` |
+| `"I {love&puppies?love puppies:hate everything}!"` | `{ love: true, puppies: true }` | `"I love puppies!"` |
+
+Here we use the `&` operator for multiple checks, but `,` and ` ` are both valid as well, ie `{check1,check2?both are true:neither are true}` or `{check1 check2?both are true:neither are true}`
+
+For each check, rather than just checking whether a value is truthy, you can do a wide range of checks, such as equivalence (`=` or `!=`), and comparisons (`<` or `>` or `<=` or `>=`).
+
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"That is {thing=cool?pretty neat:kinda lame}!"` | `{}` | `"That is kinda lame!"` |
+| `"That is {thing=cool?pretty neat:kinda lame}!"` | `{ thing: true }` | `"That is kinda lame!"` |
+| `"That is {thing=cool?pretty neat:kinda lame}!"` | `{ thing: "cool" }` | `"That is pretty neat!"` |
+| `"You are {bananas<0?in banana debt:rich with bananas}!"` | `{ bananas: -5 }` | `"You are in banana debt!"` |
+| `"You are {bananas<0?in banana debt:rich with bananas}!"` | `{ bananas: 5 }` | `"You are rich with bananas!"` |
+
 
 ### Escape Segment
 
