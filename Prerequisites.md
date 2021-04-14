@@ -14,6 +14,6 @@ Technically VSCode is not required to build a Wayward mod, but it's highly recom
 - Adds syntax highlighting for translation interpolation in all JSON-with-comments files. (Files matching `/lang/file.json` are loaded as that type)
 
 **Install**: Search for "Wayward Schemas" in the "Extensions" tab of VSCode.  
-<sub>If you're not using VSCode, you can feel free to extract our schemas from [the repository](https://github.com/WaywardGame/wayward-schemas) and use them in another editor/IDE.</sub>
+<sub>If you're not using VSCode, you can feel free to extract our schemas or textmate grammar injection from [the repository](https://github.com/WaywardGame/wayward-schemas) and use them in another editor/IDE.</sub>
 
 # Next: [`+mod create` & `+mod update`](./mod-create-&-update)
