@@ -6,9 +6,9 @@ A segment in Wayward is defined as the string between an opening curly brace `{`
 
 ## Table of Contents
 ##### Basics
+- ["Escaping" Interpolation](#escaping-interpolation)
 - [Argument Segment](#argument-segment)
 - [Conditional Segment](#conditional-segment)
-- [Escape Segment](#escape-segment)
 ##### Formatting
 - [Color Segment](#color-segment)
 - [Bold Segment](#bold-segment)
@@ -25,6 +25,15 @@ A segment in Wayward is defined as the string between an opening curly brace `{`
 
 
 ## Basics
+
+### "Escaping" Interpolation
+
+Say you want to include curly braces or other content which normally would be interpolated. When that is the case, you can "escape" it.
+
+| Translation | Arguments | Result |
+| --- | --- | --- |
+| `"Arg 0 is {0}. Escaped: Arg 0 is \\{0\\}."` | `"foo"` | `"Arg 0 is foo. Escaped: Arg 0 is {0}."` |
+
 
 ### Argument Segment
 | Translation | Arguments | Result |
@@ -93,15 +102,6 @@ For each check, rather than just checking whether a value is truthy, you can do 
 | `"That is {thing=cool?pretty neat:kinda lame}!"` | `{ thing: "cool" }` | `"That is pretty neat!"` |
 | `"You are {bananas<0?in banana debt:rich with bananas}!"` | `{ bananas: -5 }` | `"You are in banana debt!"` |
 | `"You are {bananas<0?in banana debt:rich with bananas}!"` | `{ bananas: 5 }` | `"You are rich with bananas!"` |
-
-
-### Escape Segment
-
-Say you want to include curly braces or other content which normally would be interpolated. When that is the case, you can "escape" it.
-
-| Translation | Arguments | Result |
-| --- | --- | --- |
-| `"Arg 0 is {0}. Escaped: {{Arg 0 is {0}.}}"` | `"foo"` | `"Arg 0 is foo. Escaped: Arg 0 is {0}."` |
 
 
 ## Formatting
