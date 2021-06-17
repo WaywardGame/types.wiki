@@ -64,6 +64,8 @@ When we make significant changes to our codebase, for example: upgrading from ES
 
 As we make these changes, we always make sure our documentation (and this guide) is up to date and shows how to make mods for the current or upcoming version. You can always find the [Hello World](./Script-Mods#example-mod-hello-world) section showcasing how to create a very basic mod for the latest version. Also, we supply all our [official mods](https://github.com/WaywardGame) on GitHub as examples of what we do to update our own mods. You can browse the commits of each mod to see what we did as we upgraded to each Wayward version. You can even browse [the repository for the website listing all of Wayward's types](https://github.com/WaywardGame/waywardgame.github.io/commits/master) to see what we are changing from version to version.
 
+Alternatively or additionally, there is a video produced detailing the steps needed to update your mod from a previous version here: https://www.youtube.com/watch?v=KT2VLY7isiY for a general guideline or workflow.
+
 ## How do I find out the name and path of imports?
 
 If you are using Visual Studio Code, we recommend installing the [TSLint extension](https://marketplace.visualstudio.com/items?itemName=eg2.tslint). When typing names of interfaces, enums and more, TSLint will show a red squiggly line underneath if they are not imported already. After clicking on the definition/error/line, a small light bulb will appear in the left gutter. Clicking on this light bulb will allow you to automatically import the declaration. For example, typing `ItemType` should trigger an error with TSLint. Clicking on the line, then the light bulb, will show:
