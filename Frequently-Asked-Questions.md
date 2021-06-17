@@ -68,25 +68,25 @@ Alternatively or additionally, there is a video produced detailing the steps nee
 
 ## How do I find out the name and path of imports?
 
-If you are using Visual Studio Code, we recommend installing the [TSLint extension](https://marketplace.visualstudio.com/items?itemName=eg2.tslint). When typing names of interfaces, enums and more, TSLint will show a red squiggly line underneath if they are not imported already. After clicking on the definition/error/line, a small light bulb will appear in the left gutter. Clicking on this light bulb will allow you to automatically import the declaration. For example, typing `ItemType` should trigger an error with TSLint. Clicking on the line, then the light bulb, will show:
+If you are using Visual Studio Code, we recommend installing the [ESLint extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). When typing names of interfaces, enums, and more, TSLint will show a red squiggly line underneath if they are not imported already. After clicking on the definition/error/line, a small light bulb will appear in the left gutter. Clicking on this light bulb will allow you to automatically import the declaration. For example, typing `ItemType` should trigger an error with ESLint. Clicking on the line, then the light bulb, will show:
 
-> Add "ItemType" to existing import declarations from "item/IItem".
+> Add "ItemType" to existing import declarations from "game/item/IItem".
 
-Or, if you don't have any "item/IItem" import declarations yet:
+Or, if you don't have any "game/item/IItem" import declarations yet:
 
-> Import "ItemType" from "item/IItem".
+> Import 'ItemType' from module "game/item/IItem"
 
 Clicking this option will add something like following to the top of your file:
 
 ```ts
-import { ItemType } from "item/IItem";
+import { ItemType } from "game/item/IItem";
 ```
 
 Note: If the above steps do not work, you can also find the location of imports using these steps:
 1. Go to the online Wayward types explorer: https://waywardgame.github.io/
 2. Find the type you want to import, for example [ItemType](https://waywardgame.github.io/enums/itemtype.html)
-3. Find on the page where it says "Defined in src/\<some file path\>:\<line number\>", for example ItemType's Enumeration members list that they're defined in `src/item/IItem.ts`. 
-4. The part of that you want for imports is what comes after `src/` and before `.ts`, so in this case, `import { ItemType } from "item/IItem";`
+3. Find on the page where it says "Defined in game/\<some file path\>:\<line number\>", for example ItemType's Enumeration members list that they're defined in `game/item/IItem.ts`. 
+4. The part of that you want for imports is what comes after `game/` and before `.ts`, so in this case, `import { ItemType } from "game/item/IItem";`
 
 ## I need more help!!!
 
