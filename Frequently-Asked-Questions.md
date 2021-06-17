@@ -27,9 +27,13 @@ Make sure to restart your editor before trying again.
 
 ## How do I open the console in-game?
 
-This is explained a bit in the [Debugging](#debugging) section of this guide.
+Simply use the default bind to open the "Developers Tools", which features the console with <kbd>F10</kbd>.
 
-But in short: open the options menu, scroll near the bottom, and click "Toggle Developer Tools". This will open the Developer Tools which features the console.
+Alternatively:
+
+1. Open the options menu.
+1. Scroll near the bottom, or click the "Developer" link on the left sidebar.
+1. Click "Toggle Developer Tools".
 
 ## Windows is showing a "You must type a file name." dialog when trying to rename a folder ".vscode".
 
@@ -49,7 +53,7 @@ mkdir .vscode
 
 When we make significant changes to our codebase, for example: upgrading from ES5 to ES6 in beta 2.2, or moving to a modular codebase in beta 2.3, you may have to make many changes to your mod so that it runs on the latest version. This is an unfortunate side effect of still being in beta. As we move to towards a more stable, non-beta release, you may expect less of these huge changes.
 
-As we make these changes, we always make sure our documentation (and this guide) is up to date and shows how to make mods for the current or upcoming version. You can always find the [Hello World](./Script-Mods#hello-world-example) section showcasing how to create a very basic mod for the latest version. Also, we supply all our [official mods](https://github.com/WaywardGame) on GitHub as examples of what we do to update our own mods. You can browse the commits of each mod to see what we did as we upgraded to each Wayward version. You can even browse [the repository for the website listing all of Wayward's types](https://github.com/WaywardGame/waywardgame.github.io/commits/master) to see what we are changing from version to version.
+As we make these changes, we always make sure our documentation (and this guide) is up to date and shows how to make mods for the current or upcoming version. You can always find the [Hello World](./Script-Mods#example-mod-hello-world) section showcasing how to create a very basic mod for the latest version. Also, we supply all our [official mods](https://github.com/WaywardGame) on GitHub as examples of what we do to update our own mods. You can browse the commits of each mod to see what we did as we upgraded to each Wayward version. You can even browse [the repository for the website listing all of Wayward's types](https://github.com/WaywardGame/waywardgame.github.io/commits/master) to see what we are changing from version to version.
 
 ## How do I find out the name and path of imports?
 
@@ -77,4 +81,4 @@ Note: If the above steps do not work, you can also find the location of imports 
 
 Calm down! The community is here to help. Simply post your issue or problem in the [Workshop discussion forum](http://steamcommunity.com/workshop/discussions/?appid=379210).
 
-Want more of a real-time support approach? You can also try on [Discord](https://discord.gg/wayward). Make sure to post in the `#wayward-modding` channel.
+Want more of a real-time support approach? You can also try on [Discord](https://discord.gg/wayward). Make sure to post in the `#modding` channel.
