@@ -1,6 +1,7 @@
 # Table of Contents
 
 - [Visual Studio Code is showing errors (even in example mods) and/or cannot compile.](#visual-studio-code-is-showing-errors-even-in-example-mods-andor-cannot-compile)
+- [When attempting to compile, I am getting a "execution of scripts is disabled on this system" error.](#when-attempting-to-compile-i-am-getting-a-execution-of-scripts-is-disabled-on-this-system-error)
 - [How do I open the console in-game?](#how-do-i-open-the-console-in-game)
 - [Windows is showing a "You must type a file name." dialog when trying to rename a folder ".vscode".](#windows-is-showing-a-you-must-type-a-file-name-dialog-when-trying-to-rename-a-folder-vscode)
 - [How do I upgrade my mod from version to version?](#how-do-i-upgrade-my-mod-from-version-to-version)
@@ -24,6 +25,14 @@ npm install -g typescript
 ```
 
 Make sure to restart your editor before trying again.
+
+## When attempting to compile, I am getting a "execution of scripts is disabled on this system" error.
+
+On Windows, depending on your security settings, execution of scripts may be disabled on your system using PowerShell. To enable execution of scripts, use the following command in PowerShell:
+
+```Set-ExecutionPolicy RemoteSigned -Scope CurrentUser``` for the current user or ```Set-ExecutionPolicy RemoteSigned -Scope LocalMachine``` to enable it for all users on your system, then follow the on-screen prompts.
+
+Depending on your security settings, PowerShell may have to be ran in administrative mode for this to work. To do this, you can right click PowerShell and click "Run as administrator".
 
 ## How do I open the console in-game?
 
