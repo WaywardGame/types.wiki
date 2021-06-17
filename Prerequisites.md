@@ -1,6 +1,7 @@
 ## [Node.js](https://nodejs.org) (required)
 Node.js will be used by Wayward to install the latest version of the Wayward "types" (used to compile your mod & give you errors, hints, & suggestions through VSCode).
-<sub>Installing Node.js will prompt you to install Python, Visual Studio Build Tools, and Chocolatey. These are not necessary to install for Wayward modding.</sub>
+
+_Note: Installing Node.js will prompt you to install Python, Visual Studio Build Tools, and Chocolatey. These are not necessary to install for Wayward modding._
 
 ## [VSCode](https://code.visualstudio.com/) (recommended)
 VSCode is a light-weight IDE that has very good TypeScript support.
