@@ -45,7 +45,7 @@ Updates your mod to the currently-installed Wayward version. This is only useful
 3. Open the folder in VSCode or navigate to it in any terminal application, depending on your OS.
 
 4. Run a command to create or update the mod.
-    - Windows Example: `..\..\wayward.cmd +mod create . +script`
+    - Windows Example: `..\..\bin\wayward.cmd +mod create . +script`
     - macOS Example: `../../Wayward.app/Contents/MacOS/Electron +mod create . +script`
     - Linux Example: `../../wayward +mod create . +script`
 
