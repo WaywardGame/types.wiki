@@ -21,6 +21,7 @@
 - Adding Doodads
 - Adding Creatures
 - Adding Dialogs
+- [Adding Magical Properties](./Adding-Magical-Properties)
 - [Actions & Multiplayer](./Actions-&-Multiplayer)
 - Event Handlers
 - Injection
