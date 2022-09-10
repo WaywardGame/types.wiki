@@ -2,7 +2,7 @@
 
 Like most custom registrations, adding custom magical properties is done via the `@Register` decorators.
 
-This documentation's examples will describe adding magical properties for the "Odd Magicks" mod.
+This documentation's examples will describe adding magical properties for the ["Odd Magicks" mod](https://github.com/WaywardGame/oddmagicks).
 
 ## Basic Magical Property
 Let's say we want to add a magical property called "floaty" which reduces the stamina that jumping takes.
