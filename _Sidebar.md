@@ -15,6 +15,7 @@
 - [Stylesheets](./Stylesheets)
 
 **Script Documentation**
+
 (apologies for the missing guides)
 - [Using Translations](./Using-Translations)
 - [Registrations](./Registrations)
