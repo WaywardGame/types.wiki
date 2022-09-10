@@ -15,14 +15,16 @@
 - [Stylesheets](./Stylesheets)
 
 **Script Documentation**
+(apologies for the missing guides)
 - [Using Translations](./Using-Translations)
 - [Registrations](./Registrations)
+- Event Handlers
+- Injection
 - Adding Items
 - Adding Doodads
 - Adding Creatures
-- Adding Dialogs
 - [Adding Magical Properties](./Adding-Magical-Properties)
 - [Actions & Multiplayer](./Actions-&-Multiplayer)
-- Event Handlers
-- Injection
+- Adding Dialogs
+- Context Menu/Action Bar Actions
 - Inter-mod Registries
