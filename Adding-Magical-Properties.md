@@ -1,3 +1,5 @@
+### Magical property modding support requires Wayward: Wheels & Wetlands (2.12.0-beta) or newer.
+
 Like most custom registrations, adding custom magical properties is done via the `@Register` decorators.
 
 This documentation's examples will describe adding magical properties for the "Odd Magicks" mod.
