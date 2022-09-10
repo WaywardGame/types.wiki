@@ -15,8 +15,6 @@
 - [Stylesheets](./Stylesheets)
 
 **Script Documentation**
-
-(apologies for the missing guides)
 - [Using Translations](./Using-Translations)
 - [Registrations](./Registrations)
 - Event Handlers
@@ -29,3 +27,5 @@
 - Adding Dialogs
 - Context Menu/Action Bar Actions
 - Inter-mod Registries
+
+(apologies for all the missing guides, we'll get to them at some point)
