@@ -78,7 +78,7 @@ It's there! But it's giving the raw value instead of a percentage. Can we fix th
 
 #### `ItemEquipInfo.isMagicalPropertyPercentage`
 Coincidentally, there's a helper we can inject into for that, too!
-```
+```ts
 @InjectObject(ItemEquipInfo.methods, "isMagicalPropertyPercentage", InjectionPosition.Post)
 protected onItemEquipInfoIsMagicalPropertyPercentage(api: IInjectionApi<typeof ItemEquipInfo["methods"], "isMagicalPropertyPercentage">, info: IGetUseInfo<typeof ItemEquipInfo>, type: MagicalPropertyType) {
 	if (type === this.magicalPropertyFloaty) {
