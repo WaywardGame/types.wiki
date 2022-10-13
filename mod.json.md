@@ -1,5 +1,31 @@
 The `mod.json` file contains all the metadata for a mod. It describes the mod, it controls how the game will load the mod, it specifies what's in the mod, etc.
 
+# Example
+```json
+{
+	"name": "Example Mod",
+	"description": "This is an example mod that uses every property.",
+	"version": "1.0.0",
+	"author": "Yuudaari",
+	
+	"dependencies": [ "474819610" ],
+	"tags": [ "User Interface" ],
+
+	"file": "out/Mod",
+	"waywardVersion": "2.8.4-beta",
+	"multiplayer": "clientside",
+	"unloadable": true,
+	"allowUnlockingMilestones": true,
+	
+	"languages": [ "lang/english" ],
+	"customizations": true,
+	"stylesheets": [ "style/mod" ],
+	"imageOverrides": true,
+	
+	"publishedFileId": "474819583"
+}
+```
+
 # Required Properties
 
 #### `name`
@@ -90,32 +116,6 @@ Note: We reserve the right to update tags on our end in order to prevent abuse a
 
 #### `publishedFileId`
 This property is the Steam Workshop identification for your mod, and, after publishing, it will match the `id` shown in your mod's Workshop URL. Do not set this property manually.
-
-# Full Example
-```json
-{
-	"name": "Example Mod",
-	"description": "This is an example mod that uses every property.",
-	"version": "1.0.0",
-	"author": "Yuudaari",
-	
-	"dependencies": [ "474819610" ],
-	"tags": [ "User Interface" ],
-
-	"file": "out/Mod",
-	"waywardVersion": "2.8.4-beta",
-	"multiplayer": "clientside",
-	"unloadable": true,
-	"allowUnlockingMilestones": true,
-	
-	"languages": [ "lang/english" ],
-	"customizations": true,
-	"stylesheets": [ "style/mod" ],
-	"imageOverrides": true,
-	
-	"publishedFileId": "474819583"
-}
-```
 
 # Next:
 - [Script Mods](./Script-Mods) — Add content or tweak functionality with scripts.
