@@ -6,14 +6,14 @@ The `mod.json` file contains all the metadata for a mod. It describes the mod, i
 	"name": "Example Mod",
 	"description": "This is an example mod that uses every property.",
 	"version": "1.0.0",
-	"author": "Yuudaari",
+	"author": "Your Name Here",
 	
-	"dependencies": [ "474819610" ],
+	"dependencies": [ "<publishedFileId of another mod>" ],
 	"tags": [ "User Interface" ],
 
 	"file": "out/Mod",
-	"waywardVersion": "2.8.4-beta",
-	"multiplayer": "clientside",
+	"waywardVersion": "2.12.0-beta",
+	"multiplayer": "compatible",
 	"unloadable": true,
 	"allowUnlockingMilestones": true,
 	
@@ -22,7 +22,7 @@ The `mod.json` file contains all the metadata for a mod. It describes the mod, i
 	"stylesheets": [ "style/mod" ],
 	"imageOverrides": true,
 	
-	"publishedFileId": "474819583"
+	"publishedFileId": "<numbers provided by steam>"
 }
 ```
 
