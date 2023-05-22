@@ -11,9 +11,13 @@ Wayward uses a combination of HTML, CSS, JavaScript, and WebGL (shaders) for all
     - Although you can technically mod Wayward with normal JS, it will not be particularly pleasant, so we do not recommend it.
 
 # Next: [Prerequisites](./Prerequisites)
+To continue the modding guide, click the above link. 
 
 
-### Other Useful Links
+***
+
+
+# Other Useful Links
 
 ## [Wayward Types Viewer](https://waywardgame.github.io/)
 A pretty, searchable list of all the type definitions in Wayward. For Wayward's *raw* type definitions, see the [`types` repository](https://github.com/WaywardGame/types/tree/master/definitions). 
