@@ -5,7 +5,7 @@ Wayward's language JSON files are used to provide new languages. They are also u
 In a console, simply run a command to set up a language in your mod. For more information on this command, see [this guide](./-mod-create-&-update).
 ```bat
 cd "C:/Program Files (x86)/Steam/steamapps/common/Wayward/mods"
-..\wayward.cmd +mod create HelloWorld +language
+..\bin\wayward.cmd +mod create HelloWorld +language
 ```
 
 # Table of Contents
