@@ -1,4 +1,5 @@
 **Getting Started**
+- [Introduction](./home)
 - [Prerequisites](./Prerequisites)
 - [`+mod create` & `+mod update`](./mod-create-&-update)
 - [mod.json](./mod.json)
