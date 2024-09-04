@@ -19,9 +19,6 @@ To continue the modding guide, click the above link.
 
 # Other Useful Links
 
-## [Wayward Types Viewer](https://waywardgame.github.io/)
-A pretty, searchable list of all the type definitions in Wayward. For Wayward's *raw* type definitions, see the [`types` repository](https://github.com/WaywardGame/types/tree/master/definitions). 
-
 ## [Modding Examples](https://github.com/WaywardGame)
 Every official mod created for Wayward, and some other Wayward-related projects.
 
