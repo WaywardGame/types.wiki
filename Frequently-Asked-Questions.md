@@ -82,12 +82,6 @@ Clicking this option will add something like following to the top of your file:
 import { ItemType } from "game/item/IItem";
 ```
 
-Note: If the above steps do not work, you can also find the location of imports using these steps:
-1. Go to the online Wayward types explorer: https://waywardgame.github.io/
-2. Find the type you want to import, for example [ItemType](https://waywardgame.github.io/enums/itemtype.html)
-3. Find on the page where it says "Defined in game/\<some file path\>:\<line number\>", for example ItemType's Enumeration members list that they're defined in `game/item/IItem.ts`. 
-4. The part of that you want for imports is what comes after `game/` and before `.ts`, so in this case, `import { ItemType } from "game/item/IItem";`
-
 ## I need more help!!!
 
 Calm down! The community is here to help. Simply post your issue or problem in the [Workshop discussion forum](http://steamcommunity.com/workshop/discussions/?appid=379210).
