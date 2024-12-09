@@ -1,9 +1,6 @@
 # [Discord](https://discord.gg/wayward)
 The `#modding` channel is the best way to ask modding-related questions, as it will get the fastest response, between developers and other modders.
 
-# [Types Wiki](https://waywardgame.github.io)
-A more organized view of the types in this repository.
-
 # Example Mods
 
 ## Simple
