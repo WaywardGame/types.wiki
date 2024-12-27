@@ -32,7 +32,7 @@ The `mod.json` file contains all the metadata for a mod. It describes the mod, i
 The name of the mod as it will appear in-game. The names of [registrations](./Registrations) will also use this property. For example, if your mod's name is `Cool Mod` and you register an item called `AmazingThingy`, the name generated will be `ModCoolModAmazingThingy`.
 
 #### `description`
-The description of your mod. This will appear in the mods menu.
+The description of your mod. This property cannot be blank. This will appear in the mods menu.
 
 #### `version`
 The version of your mod. This will appear in the mods menu, but has no further internal use. However, you may use it in your mod's scripts to save versioned data.
