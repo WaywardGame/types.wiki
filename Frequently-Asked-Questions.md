@@ -86,4 +86,4 @@ import { ItemType } from "game/item/IItem";
 
 Calm down! The community is here to help. Simply post your issue or problem in the [Workshop discussion forum](http://steamcommunity.com/workshop/discussions/?appid=379210).
 
-Want more of a real-time support approach? You can also try on [Discord](https://discord.gg/wayward). Make sure to post in the `#modding` channel.
+Want more of a real-time support approach? You can also try on [Discord](https://discord.gg/wayward). Make sure to post a new thread in the `modding` channel.
