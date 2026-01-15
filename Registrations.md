@@ -1,29 +1,28 @@
-Registrations are the main way to add new content to the game.
+For the primary example of mod registrations, consider checking out the source code for the mod [Troposphere](https://github.com/WaywardGame/troposphere), which registers a number of things — creatures, doodads, items, actions, terrain, etc. 
 
+<sup>As of Jan 2026, other official mods, and older mods you find may not be updated to the new mod registration system yet, which means you'd be referencing code that's registering things with something called "decorators" instead of function calls. If you don't understand what that means, you *definitely* should be using the new mod registration system.</sup>
+
+Mod registrations come in two types:
 ```ts
-@Register.item("argus", {
-	attack: 1,
-	damageType: DamageType.Blunt,
-	equip: EquipType.Held,
-	onEquip: item => Argus.INSTANCE.onEquip(item),
-	onUnequip: item => Argus.INSTANCE.onUnequip(item),
-	use: [Registry<Argus>().get("actionSeeAll")],
-	recipe: {
-		components: [
-			RecipeComponent(ItemType.Lens, 2, 2, 2),
-			RecipeComponent(ItemType.Log, 1, 1, 1),
-			RecipeComponent(ItemType.String, 1, 1, 1),
-			RecipeComponent(ItemTypeGroup.Sharpened, 1, 0),
-		],
-		skill: SkillType.Tinkering,
-		level: RecipeLevel.Advanced,
-		reputation: 10,
-	},
-	disassemble: true,
-	durability: 500,
+// register "CoolThing", which is "some registration type" (ie this could be "creature" or "item")
+const coolThing = Mod.register.someRegistrationType("CoolThing", {
+  someAttribute: 5,
+  someOtherAttribute: true,
 })
-public itemArgus: ItemType;
 ```
-<sup>An item registration excerpt from the mod [Argus](https://github.com/WaywardGame/argus).</sup>
 
-(todo)
+Sometimes you'll need to delay defining what a registration is until later, because you might need two registrations to reference each other:
+```ts
+// tell the game that "CoolThing" will exist:
+const coolThing = Mod.register.someRegistrationType("CoolThing")
+
+// ...later...
+
+// actually tell the game what CoolThing is:
+coolThing.define({
+  someAttribute: 5,
+  someOtherAttribute: true,
+})
+```
+
+If you look at the Troposphere example linked above, most of the registrations are the latter type, because a *lot* of them reference each other, and you can't reference one before its variable has been initialised.
